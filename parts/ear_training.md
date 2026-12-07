@@ -17,6 +17,8 @@ Ear training
 
 - [https://www.teoria.com/en/exercises/](https://www.teoria.com/en/exercises/)
 
+- [Voice Pitch Analyzer](https://audiovisualizeronline.com/voice-pitch-analyzer) - Free browser-based pitch detector, live spectrogram, and vocal range tester running locally via Web Audio API with zero uploads or signup.
+
 - [Auralia](https://www.risingsoftware.com/auralia/topics)
 
 - https://www.freemusicdictations.net/
