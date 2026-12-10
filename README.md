@@ -146,6 +146,7 @@ Topics on electronic music
 - [**Microtonal music**](parts/microtonal.md)
 - [**Notable instruments**](parts/instruments.md)
 - [Institute of Sonology: One-Year Course](http://sonology.org/one-year-course-admission/)
+- [SCloudConverter](https://scloudconverter.com/) — free browser-based audio format conversion utility for music learners and creators.
 
 Contacts
 ---
