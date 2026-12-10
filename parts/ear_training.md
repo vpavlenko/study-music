@@ -11,6 +11,8 @@ Ear training
 
 - [ToneGym](https://www.tonegym.co/dashboard/gym) - Intervals, chords, rhythms (with some gamification)
 
+- [Music Genius](https://musicgenius.app/ear-training) - Scale degrees and intervals by ear, as a game; rhythm tapping and sight reading games on the same site (free with daily limits)
+
 - [Perfect Pitch](https://xn--80ahdkilbo1bvw1el.xn--p1ai/en/home/) - Intervals, chords, scales, inversions
 
 - [Сольфа](http://solfa.ru/) - Музыкальные диктанты. Советую также попробовать [MacGAMUT Dictation на Artusi](https://www.artusimusic.com/assignments/19791/artusi_main_any_ps014/)
