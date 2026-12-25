@@ -36,6 +36,7 @@ I'm not interested in rhythms whatsoever, so this page really needs a maintainer
 - [Groove Pizza](https://www.ethanhein.com/wp/groove-pizza/)
 - Justin London. Hearing in Time
    - https://www.ethanhein.com/wp/2021/swing-primer/
+   - [Swing percent to milliseconds calculator](https://z-ax.com/bpmcounter/swing-calculator/) - enter a BPM and a swing percentage to see how many ms the off-beat 8th and 16th notes land late (50% straight, 66.7% triplet shuffle)
    - https://www.ethanhein.com/wp/2023/building-the-funky-drummer-beat/
    - https://www.ethanhein.com/wp/2023/god-make-me-funky/
 - John McLaughlin, S. Ganesh Vinayakram. Gateway to Rhythm (or any other course on konnakol)
